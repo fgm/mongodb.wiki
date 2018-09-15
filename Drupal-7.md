@@ -2,7 +2,7 @@
 
 The 7.x version of the suite is to this day (2018-09) the most popular by far, and also currently the richest of all, feature-wise. Like 8.x-2.x, it includes a base (driver) module and logger submodule, but it also includes much more.
 
-It is production-proven in hundreds of larger Drupal 7 sites.
+It is production-proven in hundreds of larger Drupal 7 sites, most famously https://whitehouse.gov and https://examiner.com
 
 
 ## Extra supported components
@@ -30,3 +30,4 @@ It is production-proven in hundreds of larger Drupal 7 sites.
 ## Resources
 
 * A [tutorial on Drupal 7 with MongoDB](http://spf13.com/post/getting-started-with-drupal-and-mongodb/) by Go developer Steve Francia, of [Hugo](https://gohugo.io/) fame.
+* A [technical presentation on MongoDB use for whitehouse.gov](https://www.slideshare.net/ForestMars/mongo-drupal) by Forest Mars

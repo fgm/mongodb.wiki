@@ -26,3 +26,7 @@ It is production-proven in hundreds of larger Drupal 7 sites.
 
 * [EntityFieldQuery Views Backend](http://drupal.org/project/efq_views) provides Views EFQ integration.
 * [MongoDB DBTNG](http://drupal.org/project/mongodb_dbtng) is a proof of concept implementation for MongoDB used through the Drupal core SQL API.
+
+## Resources
+
+* A [tutorial on Drupal 7 with MongoDB](http://spf13.com/post/getting-started-with-drupal-and-mongodb/) by Go developer Steve Francia, of [Hugo](https://gohugo.io/) fame.

@@ -1,3 +1,5 @@
+# MongoDB for Drupal 6
+
 The 6.x version of the suite includes a base (driver) module and logger submodule essentially equivalent to the 7.x versions.
 
 It also contains "hidden" Cache, Queue, and Session implementations, documented in the package README. These are hidden because they were never supported and had therefore no place in the final 6.x-1.0 release.

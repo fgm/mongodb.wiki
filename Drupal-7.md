@@ -19,7 +19,7 @@ It is production-proven in hundreds of larger Drupal 7 sites, most famously http
 
 ## Requirements
 
-* PHP 5.4.5 to 5.6.x with the <code>mongo</code> extension. Compatible with PHP 7 using the alcaeus adapter [see](https://www.drupal.org/project/mongodb/issues/2644482).
+* PHP 5.4.5 to 5.6.x with the <code>mongo</code> extension. Compatible with PHP 7 using the alcaeus adapter, see [#2644482](https://www.drupal.org/project/mongodb/issues/2644482).
 * MongoDB 3.0 to 3.6.x
 
 ## Related projects for Drupal 7.x

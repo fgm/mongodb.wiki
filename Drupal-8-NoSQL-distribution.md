@@ -14,4 +14,6 @@ To try this version, you will need:
 
 # Drumongous
 
-Outside this project, @daffie has been working hard on a [Drumongous](https://gitlab.com/daffie/drumongous) NoSQL distribution based on the 8.x-1.x branch, but evolved separately.
+Outside this project, @daffie has been working hard on a [Drumongous](https://gitlab.com/daffie/drumongous) NoSQL distribution based on the 8.x-1.x branch, but evolved separately. 
+
+You can use [Drupal867](https://gitlab.com/daffie/mongodb867) a ready-to-run DDEV environment running the NoSQL distribution, for an easier start.
